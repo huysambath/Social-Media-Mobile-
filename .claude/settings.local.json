@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 480 flutter run -d 236446B5-DF6E-4792-8F5C-939D4EA9CC84 -t lib/main_music_probe.dart --debug)",
+      "Bash(grep -v \"^$\")",
+      "Read(//Users/huysambath/Documents/kaifin/**)",
+      "Read(//Users/huysambath/Documents/kaifin/front/**)"
+    ]
+  }
+}
